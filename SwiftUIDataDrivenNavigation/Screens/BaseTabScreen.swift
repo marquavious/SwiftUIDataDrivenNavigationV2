@@ -41,7 +41,7 @@ struct BaseTabScreen: View {
 
 	private func binding(for tab: AppTabs) -> Binding<NavigationPath> {
 		Binding(
-			get: { routes[tab, default: NavigationPath()] },
+			get: { routes[tab] ?? NavigationPath() },
 			set: { routes[tab] = $0 }
 		)
 	}
@@ -61,7 +61,7 @@ struct BaseTabScreen: View {
 			}
 		}
 		.environment(\.navigate, NavigationAction(action: { route in
-			var navigationPath = routes[selectedTab, default: NavigationPath()]
+			var navigationPath = routes[selectedTab] ?? NavigationPath()
 			navigationPath.append(route)
 			routes[selectedTab] = navigationPath
 		}))
