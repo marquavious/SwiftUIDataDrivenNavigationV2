@@ -8,6 +8,7 @@
 import SwiftUI
 
 struct PostView: View {
+
 	let id: Int
 
 	var body: some View {

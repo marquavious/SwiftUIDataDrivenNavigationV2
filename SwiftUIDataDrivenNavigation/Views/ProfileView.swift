@@ -9,7 +9,7 @@ import SwiftUI
 
 struct ProfileView: View {
 
-	@Environment(\.navigate) var navigate
+	@Environment(\.navigate) private var navigate
 
 	let id: Int
 

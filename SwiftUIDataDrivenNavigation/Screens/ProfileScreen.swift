@@ -9,7 +9,7 @@ import SwiftUI
 
 struct ProfileScreen: View {
 
-	@Environment(\.navigate) var navigate
+	@Environment(\.navigate) private var navigate
 
 	var body: some View {
 		Text("Profile View")

@@ -29,7 +29,7 @@ enum HomeFeedRoutes: Hashable {
 	var destination: some View {
 		switch self {
 		case .post(id: let id):
-			Text("Post \(id)")
+			PostView(id: id)
 		}
 	}
 }

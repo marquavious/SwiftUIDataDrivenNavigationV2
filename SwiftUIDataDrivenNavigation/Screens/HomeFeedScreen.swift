@@ -9,10 +9,11 @@ import SwiftUI
 
 struct HomeFeedScreen: View {
 
-	@Environment(\.navigate) var navigate
+	@Environment(\.navigate) private var navigate
 
 	var body: some View {
 		Text("Home Feed")
+
 		Button("Navigate to Profile View") {
 			navigate(.profile(.profile(2334)))
 		}
